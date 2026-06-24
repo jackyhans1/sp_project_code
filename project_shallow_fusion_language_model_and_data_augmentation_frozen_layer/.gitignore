@@ -1,0 +1,39 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Model checkpoints and training artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoint-*/
+**/checkpoint-*/
+optimizer.pt
+scheduler.pt
+scaler.pt
+rng_state.pth
+training_args.bin
+
+# Pretrained language model artifacts
+*.bin
+*.arpa
+*.klm
+**/language_model/*.bin
+**/pretrained_lm/.cache/
+
+# Hugging Face / runtime caches
+.cache/
+**/.cache/
+runs/
+wandb/
